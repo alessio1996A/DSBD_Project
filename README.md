@@ -149,7 +149,5 @@ Il sistema espone le seguenti API su `localhost`.
 
 ###  Autori
 
-Arena Giorgia
-
-Tornabene Alessio
+Progetto svolto in coppia con [Giorgia Arena](https://github.com/ArenaGiorgia) per il corso di Sistemi Distribuiti e Big Data (A.A. 2025/26).
 
